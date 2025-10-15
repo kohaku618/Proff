@@ -6,6 +6,8 @@
   text-align: center;
 }
 
+/* 以下オセロ */
+
 /* ゲーム盤のスタイル */
 .board {
   display: grid;
@@ -82,4 +84,30 @@
   align-items: center;
 
   pointer-events: none;
+}
+
+/* 以下ブロック崩し */
+
+.game-area {
+  margin: 20px auto;
+  border: 2px solid #333;
+  background-color: #f0f0f0;
+  position: relative;
+  overflow: hidden; /* 要素の範囲指定 */
+}
+
+.paddle {
+  width: 100px;
+  height: 20px;
+  background-color: #333;
+  position: absolute;
+  bottom: 10px;
+}
+
+.ball {
+width: 20px;
+height: 20px;
+background-color: #c00;
+border-radius: 50%;
+position: absolute;
 }

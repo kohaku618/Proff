@@ -3,7 +3,7 @@ import Game from "../games/breakout/Game";
 const BreakoutPage = () => {
     return (
         <div>
-            <h2>ブロック崩し</h2>
+            <h1>ブロック崩し</h1> 
             <Game />
         </div>
     );
